@@ -1,8 +1,6 @@
 ## Metadrive Racing RL
 
-Reinforcement learning experiments for multi-agent racing in the MetaDrive environment. Full training & eval pipeline.
-
-- Built around MetaDrive: https://github.com/VAIL-UCLA/MetaDrive-Arena
+Reinforcement learning for multi-agent racing in the MetaDrive environment: https://github.com/VAIL-UCLA/MetaDrive-Arena.
 
 ## PPO Objective
 
