@@ -1,12 +1,10 @@
 ## Metadrive Racing RL
 
-Reinforcement learning experiments for multi-agent racing in the MetaDrive environment. Full training & eval pipeline. The final approach placed 5/94 students in the course competition.
+Reinforcement learning experiments for multi-agent racing in the MetaDrive environment. Full training & eval pipeline.
 
 - Built around MetaDrive: https://github.com/VAIL-UCLA/MetaDrive-Arena
 
 ## PPO Objective
-
-This project uses Proximal Policy Optimization as the base training algorithm. PPO was kept as the main optimizer because the largest gains came from better task formulation, reward shaping, and evaluation rather than from replacing the algorithm itself.
 
 The PPO policy ratio is:
 
