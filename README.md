@@ -1,22 +1,8 @@
-# MetaDrive Racing RL
+## Metadrive Racing RL
 
-Reinforcement learning experiments for multi-agent racing in the MetaDrive environment, focused on training competitive continuous-control racing agents and evaluating them against scripted and learned opponents.
+Reinforcement learning experiments for multi-agent racing in the MetaDrive environment. Full training & eval pipeline. The final approach placed 5/94 students in the course competition.
 
-This project is built around the MetaDrive / MetaDrive Arena ecosystem:
-
-- MetaDrive Arena: https://github.com/VAIL-UCLA/MetaDrive-Arena
-
-## Project Summary
-
-This repository contains a full training and evaluation pipeline for MetaDrive racing. The final approach in this repository placed 5th out of 94 students in the course competition.
-
-The repository includes:
-
-- local racing environments and map definitions
-- reconstructed evaluation-style maps for local testing
-- PPO training and evaluation code
-- opponent-pool and self-play infrastructure
-- utilities for exporting self-contained submission agents
+- Built around MetaDrive: https://github.com/VAIL-UCLA/MetaDrive-Arena
 
 ## PPO Objective
 
@@ -49,7 +35,7 @@ L^{\mathrm{CLIP}}(\theta)
 + c_e \mathbb{E}_t[\mathcal{H}(\pi_\theta(\cdot \mid s_t))]
 ```
 
-In this repository, PPO was combined with:
+PPO was combined with:
 
 - larger actor / critic networks
 - linear learning-rate decay
@@ -69,30 +55,6 @@ flowchart LR
     F --> G[Launch Wrapper]
     G --> H[Benchmark and Submission Agent]
 ```
-
-## Repository Structure
-
-The Python source code is organized under `src/`. The repository root keeps a few short entrypoints so the main commands stay simple.
-
-- `src/train.py`
-  - PPO training entrypoint
-  - supports map splits, reward shaping, frame stacking, self-play, and resumed training
-- `src/env.py`
-  - single-agent wrapper around MetaDrive multi-agent racing
-  - contains reward shaping and optional track-guidance shaping
-- `src/racing_maps.py`
-  - local track definitions
-  - includes default maps and reconstructed evaluation-style maps
-- `src/map_splits.py`
-  - train / validation / test / server map groupings
-- `src/opponents.py`
-  - scripted and learned opponent loading helpers
-- `src/eval_local.py`
-  - direct local evaluation against scripted or learned agents
-- `src/benchmark.py`
-  - repeatable benchmark runner with JSON summaries
-- `src/track_guidance.py`
-  - reference-line progress and line-alignment helpers used for training-time shaping
 
 ## Environment Setup
 
